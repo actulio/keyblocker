@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Key Blocker</string>
+    <string name="wordmark">Key Blocker°</string>
+    <string name="service_label">Key Blocker</string>
+    <string name="service_description">Blocks the Volume Up button so a stuck key cannot change the volume. It only sees hardware key presses: it cannot read the screen or your apps, and has no internet access.</string>
+
+    <string name="key_name">VOLUME +</string>
+    <string name="pill_active">BLOCKING</string>
+    <string name="pill_paused">PAUSED</string>
+    <string name="pill_off">SERVICE OFF</string>
+    <string name="hero_on">Only Volume Up is blocked. Every other key works normally.</string>
+    <string name="hero_off">Open Accessibility and switch Key Blocker on.</string>
+
+    <string name="h1_active">Stuck key.</string>
+    <string name="h2_active">Silenced.</string>
+    <string name="body_active">Ghost presses from the Volume Up button are dropped before they reach the system.</string>
+    <string name="h1_paused">Blocking paused.</string>
+    <string name="h2_paused">Service still on.</string>
+    <string name="body_paused">Volume Up works again. Bank apps still see the service. Use the button below to turn it fully off.</string>
+    <string name="h1_off">Service off.</string>
+    <string name="h2_off">Volume Up is free.</string>
+    <string name="body_off">Safe for bank apps now. Switch the service back on in Accessibility to block the key again.</string>
+
+    <string name="blocked_label">Presses blocked</string>
+    <string name="reset_count">Reset</string>
+    <string name="today_count">↗ %1$d today</string>
+    <string name="this_week">This week</string>
+    <string name="week_total">%1$d in 7 days</string>
+
+    <string name="block_volume_up">Block Volume Up</string>
+    <string name="switch_sub_on">Blocking</string>
+    <string name="switch_sub_off">Paused (service stays on)</string>
+
+    <string name="cta_turn_off">Turn off for bank apps</string>
+    <string name="cta_turn_on">Turn on in Accessibility</string>
+    <string name="restricted_hint">Toggle greyed out? App info → ⋮ → Allow restricted settings, then try again.</string>
+
+    <string name="tile_label">Key Blocker</string>
+    <string name="tile_on">On</string>
+    <string name="tile_off">Off</string>
+    <string name="tile_hint">Tip: add the Key Blocker tile to Quick Settings to turn the service off and on without opening the app.</string>
+    <string name="privacy_note">No permissions besides key filtering. Can\'t read the screen, gets no app events, no internet.</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <!-- We draw our own dark theme; stop MIUI/Android from auto-inverting the app. -->
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <color name="bg">#121212</color>
+</resources>

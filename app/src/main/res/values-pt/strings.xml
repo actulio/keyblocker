@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Key Blocker</string>
+    <string name="wordmark">Key Blocker°</string>
+    <string name="service_label">Key Blocker</string>
+    <string name="service_description">Bloqueia o botão de aumentar volume para que uma tecla presa não mude o volume. Só vê o pressionar de botões físicos: não lê a tela nem seus apps e não tem acesso à internet.</string>
+
+    <string name="key_name">VOLUME +</string>
+    <string name="pill_active">BLOQUEANDO</string>
+    <string name="pill_paused">PAUSADO</string>
+    <string name="pill_off">SERVIÇO DESLIGADO</string>
+    <string name="hero_on">Só o Volume + é bloqueado. As outras teclas funcionam normalmente.</string>
+    <string name="hero_off">Abra a Acessibilidade e ative o Key Blocker.</string>
+
+    <string name="h1_active">Tecla travada.</string>
+    <string name="h2_active">Silenciada.</string>
+    <string name="body_active">Os toques fantasmas do Volume + são descartados antes de chegar ao sistema.</string>
+    <string name="h1_paused">Bloqueio pausado.</string>
+    <string name="h2_paused">Serviço ainda ligado.</string>
+    <string name="body_paused">O Volume + voltou a funcionar. Apps de banco ainda veem o serviço. Use o botão abaixo para desligar de vez.</string>
+    <string name="h1_off">Serviço desligado.</string>
+    <string name="h2_off">Volume + liberado.</string>
+    <string name="body_off">Pode abrir o app do banco. Religue o serviço na Acessibilidade para bloquear a tecla de novo.</string>
+
+    <string name="blocked_label">Toques bloqueados</string>
+    <string name="reset_count">Zerar</string>
+    <string name="today_count">↗ %1$d hoje</string>
+    <string name="this_week">Esta semana</string>
+    <string name="week_total">%1$d em 7 dias</string>
+
+    <string name="block_volume_up">Bloquear Volume +</string>
+    <string name="switch_sub_on">Bloqueando</string>
+    <string name="switch_sub_off">Pausado (serviço continua ligado)</string>
+
+    <string name="cta_turn_off">Desligar para o app do banco</string>
+    <string name="cta_turn_on">Ligar na Acessibilidade</string>
+    <string name="restricted_hint">Opção cinza? Informações do app → ⋮ → Permitir configurações restritas, e tente de novo.</string>
+
+    <string name="tile_label">Key Blocker</string>
+    <string name="tile_on">Ligado</string>
+    <string name="tile_off">Desligado</string>
+    <string name="tile_hint">Dica: adicione o bloco Key Blocker às Configurações rápidas para ligar e desligar sem abrir o app.</string>
+    <string name="privacy_note">Nenhuma permissão além de filtrar teclas. Não lê a tela, não recebe eventos de apps, sem internet.</string>
+</resources>

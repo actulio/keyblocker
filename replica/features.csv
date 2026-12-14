@@ -1,0 +1,17 @@
+feature,area,priority,original,clone,notes
+Block a hardware key (consume event) while screen on,core,must,yes,yes,AccessibilityService onKeyEvent returns true; swallow DOWN + repeats + UP
+Choose which key to block by pressing it,core,must,yes,no,Record trigger (S02); fallback picker Vol Up/Down
+On/off toggle per blocked key,core,must,yes,yes,Single switch (Volume Up only)
+Global pause,core,should,yes,yes,F04; quick settings tile nice-to-have
+Accessibility setup onboarding + status banner,setup,must,yes,yes,S08; detect service disabled
+Survive MIUI battery killing,setup,must,n/a,no,Guide to autostart + no battery restrictions on Xiaomi
+PT/EN localization,ux,should,yes,yes,User preference for personal apps
+Block key while screen off,core,could,yes (Expert Mode),no,Needs ADB/Shizuku-level access; verify Key Mapper first
+Block only long-press/auto-repeat (ghost presses) but allow taps,core,could,unknown,no,Heuristic: drop presses with no human-like timing; risky
+Remap key to another action,remap,could,yes,no,Out of v1 scope
+100+ actions / macros,remap,could,yes,skip,Out of scope
+Constraints (app foreground / media / lock screen),remap,could,yes,skip,Out of scope
+Floating on-screen buttons,extras,could,yes (IAP),skip,Out of scope
+Backup/restore,extras,could,yes,skip,Out of scope
+Key Mapper name/icon/copy,brand,skip,yes,skip,Owned by original
+Quick toggle to fully turn the accessibility service off/on (bank apps),setup,should,no (in-app pause only),yes,Quick Settings tile + in-app button; off via disableSelf(); on opens Accessibility settings (no extra perms)
