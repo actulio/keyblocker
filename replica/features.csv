@@ -1,6 +1,6 @@
 feature,area,priority,original,clone,notes
 Block a hardware key (consume event) while screen on,core,must,yes,yes,AccessibilityService onKeyEvent returns true; swallow DOWN + repeats + UP
-Choose which key to block by pressing it,core,must,yes,no,Record trigger (S02); fallback picker Vol Up/Down
+Choose which key to block by pressing it,core,must,yes,yes,Record trigger (S02); fallback picker Vol Up/Down
 On/off toggle per blocked key,core,must,yes,yes,Single switch (Volume Up only)
 Global pause,core,should,yes,yes,F04; quick settings tile nice-to-have
 Accessibility setup onboarding + status banner,setup,must,yes,yes,S08; detect service disabled
@@ -15,3 +15,4 @@ Floating on-screen buttons,extras,could,yes (IAP),skip,Out of scope
 Backup/restore,extras,could,yes,skip,Out of scope
 Key Mapper name/icon/copy,brand,skip,yes,skip,Owned by original
 Quick toggle to fully turn the accessibility service off/on (bank apps),setup,should,no (in-app pause only),yes,Quick Settings tile + in-app button; off via disableSelf(); on opens Accessibility settings (no extra perms)
+Block a list of keys (add by pressing; Back/Home/Power refused),core,must,yes,yes,Keys card with per-key counts; recording captured in the activity

@@ -8,7 +8,7 @@ import android.view.KeyEvent
 import android.view.accessibility.AccessibilityEvent
 
 /**
- * Swallows Volume Up while blocking is on. Every other key passes through untouched.
+ * Swallows the keys in the user's list while blocking is on. Every other key passes through untouched.
  * Returning true from onKeyEvent consumes the event (DOWN, auto-repeats and UP alike),
  * so a stuck key's repeat stream is dropped too.
  */
@@ -45,10 +45,12 @@ class BlockerService : AccessibilityService() {
     }
 
     override fun onKeyEvent(event: KeyEvent): Boolean {
-        if (event.keyCode != KeyEvent.KEYCODE_VOLUME_UP) return false
+        val code = event.keyCode
+        if (code in Prefs.UNBLOCKABLE) return false
         if (!Prefs.isBlocking(this)) return false
+        if (!Prefs.isBlockedKey(this, code)) return false
         if (event.action == KeyEvent.ACTION_DOWN && event.repeatCount == 0) {
-            Prefs.countBlocked(this)
+            Prefs.countBlocked(this, code)
         }
         return true
     }

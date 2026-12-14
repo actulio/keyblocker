@@ -3,38 +3,71 @@
     <string name="app_name">Key Blocker</string>
     <string name="wordmark">Key Blocker°</string>
     <string name="service_label">Key Blocker</string>
-    <string name="service_description">Blocks the Volume Up button so a stuck key cannot change the volume. It only sees hardware key presses: it cannot read the screen or your apps, and has no internet access.</string>
+    <string name="service_description">Blocks the hardware buttons you choose, such as a stuck Volume Up key. It only sees hardware key presses. It cannot read the screen or your apps, and has no internet access.</string>
 
-    <string name="key_name">VOLUME +</string>
     <string name="pill_active">BLOCKING</string>
     <string name="pill_paused">PAUSED</string>
+    <string name="pill_empty">NO KEYS</string>
     <string name="pill_off">SERVICE OFF</string>
-    <string name="hero_on">Only Volume Up is blocked. Every other key works normally.</string>
+    <plurals name="n_keys">
+        <item quantity="one">%1$d key</item>
+        <item quantity="other">%1$d keys</item>
+    </plurals>
+    <string name="hero_on">Only the keys in your list are blocked. Every other key works normally.</string>
     <string name="hero_off">Open Accessibility and switch Key Blocker on.</string>
 
     <string name="h1_active">Stuck key.</string>
     <string name="h2_active">Silenced.</string>
-    <string name="body_active">Ghost presses from the Volume Up button are dropped before they reach the system.</string>
+    <string name="body_active">Ghost presses from the keys in your list are dropped before they reach the system.</string>
     <string name="h1_paused">Blocking paused.</string>
     <string name="h2_paused">Service still on.</string>
-    <string name="body_paused">Volume Up works again. Bank apps still see the service. Use the button below to turn it fully off.</string>
+    <string name="body_paused">Your keys work again. Bank apps still see the service, so use the button below to turn it fully off.</string>
+    <string name="h1_empty">Nothing to block.</string>
+    <string name="h2_empty">Add a key.</string>
+    <string name="body_empty">The service is on but your list is empty. Tap Add and press the button you want to block.</string>
     <string name="h1_off">Service off.</string>
-    <string name="h2_off">Volume Up is free.</string>
-    <string name="body_off">Safe for bank apps now. Switch the service back on in Accessibility to block the key again.</string>
+    <string name="h2_off">Keys are free.</string>
+    <string name="body_off">Safe for bank apps now. Switch the service back on in Accessibility to block your keys again.</string>
+
+    <string name="keys_title">Blocked keys</string>
+    <string name="add_key">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="record_title">Press the key to block</string>
+    <string name="record_hint">Volume, camera, headset and media buttons work. Back, Home and Power can\'t be blocked. A key that is already blocked won\'t register here.</string>
+    <string name="keys_empty">No keys yet. Tap Add and press a button.</string>
+    <plurals name="key_blocked_times">
+        <item quantity="one">Blocked %1$d time</item>
+        <item quantity="other">Blocked %1$d times</item>
+    </plurals>
+    <string name="remove_key">Remove %1$s</string>
+    <string name="key_added">%1$s added</string>
+    <string name="already_blocked">%1$s is already in the list</string>
+    <string name="cant_block">%1$s can\'t be blocked</string>
+
+    <string name="k_volume_up">Volume Up</string>
+    <string name="k_volume_down">Volume Down</string>
+    <string name="k_volume_mute">Mute</string>
+    <string name="k_camera">Camera</string>
+    <string name="k_focus">Camera focus</string>
+    <string name="k_headset">Headset button</string>
+    <string name="k_play_pause">Play/Pause</string>
+    <string name="k_next">Next track</string>
+    <string name="k_previous">Previous track</string>
+    <string name="k_assistant">Assistant</string>
 
     <string name="blocked_label">Presses blocked</string>
     <string name="reset_count">Reset</string>
-    <string name="today_count">↗ %1$d today</string>
+    <string name="today_count">%1$d today</string>
     <string name="this_week">This week</string>
     <string name="week_total">%1$d in 7 days</string>
 
-    <string name="block_volume_up">Block Volume Up</string>
+    <string name="block_keys">Block keys</string>
     <string name="switch_sub_on">Blocking</string>
-    <string name="switch_sub_off">Paused (service stays on)</string>
+    <string name="switch_sub_off">Paused, service stays on</string>
 
     <string name="cta_turn_off">Turn off for bank apps</string>
     <string name="cta_turn_on">Turn on in Accessibility</string>
-    <string name="restricted_hint">Toggle greyed out? App info → ⋮ → Allow restricted settings, then try again.</string>
+    <string name="restricted_hint">Toggle greyed out? Open App info, tap ⋮ and choose Allow restricted settings, then try again.</string>
 
     <string name="tile_label">Key Blocker</string>
     <string name="tile_on">On</string>

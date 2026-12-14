@@ -3,38 +3,71 @@
     <string name="app_name">Key Blocker</string>
     <string name="wordmark">Key Blocker°</string>
     <string name="service_label">Key Blocker</string>
-    <string name="service_description">Bloqueia o botão de aumentar volume para que uma tecla presa não mude o volume. Só vê o pressionar de botões físicos: não lê a tela nem seus apps e não tem acesso à internet.</string>
+    <string name="service_description">Bloqueia os botões físicos que você escolher, como um Volume + travado. Só vê o pressionar de botões físicos. Não lê a tela nem seus apps e não tem acesso à internet.</string>
 
-    <string name="key_name">VOLUME +</string>
     <string name="pill_active">BLOQUEANDO</string>
     <string name="pill_paused">PAUSADO</string>
+    <string name="pill_empty">SEM TECLAS</string>
     <string name="pill_off">SERVIÇO DESLIGADO</string>
-    <string name="hero_on">Só o Volume + é bloqueado. As outras teclas funcionam normalmente.</string>
+    <plurals name="n_keys">
+        <item quantity="one">%1$d tecla</item>
+        <item quantity="other">%1$d teclas</item>
+    </plurals>
+    <string name="hero_on">Só as teclas da sua lista são bloqueadas. As outras funcionam normalmente.</string>
     <string name="hero_off">Abra a Acessibilidade e ative o Key Blocker.</string>
 
     <string name="h1_active">Tecla travada.</string>
     <string name="h2_active">Silenciada.</string>
-    <string name="body_active">Os toques fantasmas do Volume + são descartados antes de chegar ao sistema.</string>
+    <string name="body_active">Os toques fantasmas das teclas da lista são descartados antes de chegar ao sistema.</string>
     <string name="h1_paused">Bloqueio pausado.</string>
     <string name="h2_paused">Serviço ainda ligado.</string>
-    <string name="body_paused">O Volume + voltou a funcionar. Apps de banco ainda veem o serviço. Use o botão abaixo para desligar de vez.</string>
+    <string name="body_paused">Suas teclas voltaram a funcionar. Apps de banco ainda veem o serviço, então use o botão abaixo para desligar de vez.</string>
+    <string name="h1_empty">Nada para bloquear.</string>
+    <string name="h2_empty">Adicione uma tecla.</string>
+    <string name="body_empty">O serviço está ligado, mas a lista está vazia. Toque em Adicionar e pressione o botão que quer bloquear.</string>
     <string name="h1_off">Serviço desligado.</string>
-    <string name="h2_off">Volume + liberado.</string>
-    <string name="body_off">Pode abrir o app do banco. Religue o serviço na Acessibilidade para bloquear a tecla de novo.</string>
+    <string name="h2_off">Teclas liberadas.</string>
+    <string name="body_off">Pode abrir o app do banco. Religue o serviço na Acessibilidade para bloquear suas teclas de novo.</string>
+
+    <string name="keys_title">Teclas bloqueadas</string>
+    <string name="add_key">Adicionar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="record_title">Pressione a tecla a bloquear</string>
+    <string name="record_hint">Funciona com volume, câmera, fone e botões de mídia. Voltar, Início e Ligar não podem ser bloqueados. Uma tecla que já está bloqueada não é detectada aqui.</string>
+    <string name="keys_empty">Nenhuma tecla ainda. Toque em Adicionar e pressione um botão.</string>
+    <plurals name="key_blocked_times">
+        <item quantity="one">Bloqueada %1$d vez</item>
+        <item quantity="other">Bloqueada %1$d vezes</item>
+    </plurals>
+    <string name="remove_key">Remover %1$s</string>
+    <string name="key_added">%1$s adicionada</string>
+    <string name="already_blocked">%1$s já está na lista</string>
+    <string name="cant_block">%1$s não pode ser bloqueada</string>
+
+    <string name="k_volume_up">Volume +</string>
+    <string name="k_volume_down">Volume −</string>
+    <string name="k_volume_mute">Mudo</string>
+    <string name="k_camera">Câmera</string>
+    <string name="k_focus">Foco da câmera</string>
+    <string name="k_headset">Botão do fone</string>
+    <string name="k_play_pause">Play/Pausa</string>
+    <string name="k_next">Próxima faixa</string>
+    <string name="k_previous">Faixa anterior</string>
+    <string name="k_assistant">Assistente</string>
 
     <string name="blocked_label">Toques bloqueados</string>
     <string name="reset_count">Zerar</string>
-    <string name="today_count">↗ %1$d hoje</string>
+    <string name="today_count">%1$d hoje</string>
     <string name="this_week">Esta semana</string>
     <string name="week_total">%1$d em 7 dias</string>
 
-    <string name="block_volume_up">Bloquear Volume +</string>
+    <string name="block_keys">Bloquear teclas</string>
     <string name="switch_sub_on">Bloqueando</string>
-    <string name="switch_sub_off">Pausado (serviço continua ligado)</string>
+    <string name="switch_sub_off">Pausado, o serviço continua ligado</string>
 
     <string name="cta_turn_off">Desligar para o app do banco</string>
     <string name="cta_turn_on">Ligar na Acessibilidade</string>
-    <string name="restricted_hint">Opção cinza? Informações do app → ⋮ → Permitir configurações restritas, e tente de novo.</string>
+    <string name="restricted_hint">Opção cinza? Abra Informações do app, toque em ⋮ e escolha Permitir configurações restritas. Depois tente de novo.</string>
 
     <string name="tile_label">Key Blocker</string>
     <string name="tile_on">Ligado</string>

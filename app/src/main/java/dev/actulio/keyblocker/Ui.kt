@@ -169,6 +169,51 @@ class WeekDotsView(context: Context) : View(context) {
     }
 }
 
+/** Small line icons drawn on a 24-unit grid, so no arrows are typed as text. */
+class IconView(context: Context, private val kind: Kind, color: Int, private val sizeDp: Int = 22) : View(context) {
+    enum class Kind { ARROW_RIGHT, ARROW_UP_RIGHT, CLOSE, PLUS, CHEVRONS }
+
+    private val paint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+        style = Paint.Style.STROKE
+        strokeCap = Paint.Cap.ROUND
+        strokeJoin = Paint.Join.ROUND
+        this.color = color
+    }
+
+    override fun onMeasure(w: Int, h: Int) = setMeasuredDimension(context.dpi(sizeDp), context.dpi(sizeDp))
+
+    override fun onDraw(canvas: Canvas) {
+        val s = width / 24f
+        paint.strokeWidth = 2.2f * s
+        fun line(vararg p: Float) {
+            for (i in 0 until p.size - 2 step 2) canvas.drawLine(p[i] * s, p[i + 1] * s, p[i + 2] * s, p[i + 3] * s, paint)
+        }
+        when (kind) {
+            Kind.ARROW_RIGHT -> { line(5f, 12f, 19f, 12f); line(13f, 6f, 19f, 12f, 13f, 18f) }
+            Kind.ARROW_UP_RIGHT -> { line(7f, 17f, 17f, 7f); line(9f, 7f, 17f, 7f, 17f, 15f) }
+            Kind.CLOSE -> { line(7f, 7f, 17f, 17f); line(17f, 7f, 7f, 17f) }
+            Kind.PLUS -> { line(12f, 5f, 12f, 19f); line(5f, 12f, 19f, 12f) }
+            Kind.CHEVRONS -> listOf(3f, 9f, 15f).forEach { x -> line(x, 8f, x + 4f, 12f, x, 16f) }
+        }
+    }
+}
+
+/** Friendly names for the keys people are likely to block; anything else gets a tidied key code. */
+fun Context.keyName(code: Int): String = when (code) {
+    android.view.KeyEvent.KEYCODE_VOLUME_UP -> getString(R.string.k_volume_up)
+    android.view.KeyEvent.KEYCODE_VOLUME_DOWN -> getString(R.string.k_volume_down)
+    android.view.KeyEvent.KEYCODE_VOLUME_MUTE -> getString(R.string.k_volume_mute)
+    android.view.KeyEvent.KEYCODE_CAMERA -> getString(R.string.k_camera)
+    android.view.KeyEvent.KEYCODE_FOCUS -> getString(R.string.k_focus)
+    android.view.KeyEvent.KEYCODE_HEADSETHOOK -> getString(R.string.k_headset)
+    android.view.KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE -> getString(R.string.k_play_pause)
+    android.view.KeyEvent.KEYCODE_MEDIA_NEXT -> getString(R.string.k_next)
+    android.view.KeyEvent.KEYCODE_MEDIA_PREVIOUS -> getString(R.string.k_previous)
+    android.view.KeyEvent.KEYCODE_ASSIST, android.view.KeyEvent.KEYCODE_VOICE_ASSIST -> getString(R.string.k_assistant)
+    else -> android.view.KeyEvent.keyCodeToString(code).removePrefix("KEYCODE_")
+        .replace('_', ' ').lowercase().replaceFirstChar { it.uppercase() }
+}
+
 /** Pill switch: orange track with a white knob when on, grey when off. */
 class PillSwitch(context: Context) : View(context) {
     var onToggle: ((Boolean) -> Unit)? = null
